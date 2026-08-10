@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Available Slots | EventSync</title>
+
+    <link rel="stylesheet" href="available_slots.css">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav>
+
+        <div class="logo">EventSync</div>
+
+        <ul>
+
+            <li><a href="coordinator_dashboard.html">Dashboard</a></li>
+
+            <li><a href="event.html">Create Event</a></li>
+
+            <li><a href="#">My Events</a></li>
+
+            <li><a href="coordinator_login.html">Logout</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- Slot Selection -->
+
+    <section class="booking">
+
+        <div class="container">
+
+            <h1>Select Available Slot</h1>
+
+            <p>Select a Date and Time to check available halls.</p>
+
+            <div class="inputBox">
+
+                <label>Select Date</label>
+
+                <input type="date" id="date">
+
+            </div>
+
+            <div class="inputBox">
+
+                <label>From Time</label>
+
+                <input type="time" id="from">
+
+            </div>
+
+            <div class="inputBox">
+
+                <label>To Time</label>
+
+                <input type="time" id="to">
+
+            </div>
+
+            <div class="button-group">
+
+                <button type="button" onclick="submitSlot()">
+                    Submit
+                </button>
+
+                <button type="button"
+                    onclick="window.location.href='coordinator_dashboard.html'">
+                    Back
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        © 2026 EventSync | Shri Vishnu Engineering College for Women
+
+    </footer>
+
+    <script src="available_slots.js"></script>
+
+</body>
+
+</html>

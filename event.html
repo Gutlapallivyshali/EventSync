@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Create Event | EventSync</title>
+
+<link rel="stylesheet" href="event.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+
+EventSync
+
+</div>
+
+<ul>
+
+<li>
+
+<a href="coordinator_dashboard.html">
+
+Dashboard
+
+</a>
+
+</li>
+
+<li>
+
+<a href="event.html">
+
+Create Event
+
+</a>
+
+</li>
+
+<li>
+
+<a href="coordinator_dashboard.html#history">
+
+History
+
+</a>
+
+</li>
+
+<li>
+
+<a href="coordinator_login.html">
+
+Logout
+
+</a>
+
+</li>
+
+</ul>
+
+</nav>
+
+<section class="booking">
+
+<div class="form-container">
+
+<button class="back-btn" onclick="history.back()">
+
+← Back
+
+</button>
+
+<h1>Create Event</h1>
+
+<p>
+
+Fill the details below to submit your hall booking request.
+
+</p>
+
+<form id="bookingForm">
+
+<!-- Event Name -->
+
+<div class="inputBox">
+
+<label>Event Name</label>
+
+<input
+type="text"
+id="eventName"
+placeholder="Enter Event Name"
+required>
+
+</div>
+
+<!-- Club -->
+
+<div class="inputBox">
+
+<label>Club</label>
+
+<select id="club" required>
+
+<option value="">Select Club</option>
+
+<option>Coding Club</option>
+
+<option>Technical Club</option>
+
+<option>Cultural Club</option>
+
+<option>NSS</option>
+
+<option>NCC</option>
+
+</select>
+
+</div>
+
+<!-- Category -->
+
+<div class="inputBox">
+
+<label>Category</label>
+
+<select id="category" required>
+
+<option value="">Select Category</option>
+
+<option>Workshop</option>
+
+<option>Seminar</option>
+
+<option>Hackathon</option>
+
+<option>Guest Lecture</option>
+
+<option>Competition</option>
+
+</select>
+
+</div>
+
+<!-- Hall -->
+
+<div class="inputBox">
+
+<label>Select Hall</label>
+
+<select id="hall" required>
+
+<option value="">Choose Hall</option>
+
+<option>A Block Seminar Hall</option>
+
+<option>B Block Seminar Hall</option>
+
+<option>C Block Seminar Hall</option>
+
+<option>Open Auditorium</option>
+
+<option>Seetha Auditorium</option>
+
+</select>
+
+</div>
+
+<!-- Participants -->
+
+<div class="inputBox">
+
+<label>Expected Participants</label>
+
+<input
+type="number"
+id="participants"
+placeholder="Enter Number of Participants"
+required>
+
+</div>
+
+<!-- Date -->
+
+<div class="inputBox">
+
+<label>Event Date</label>
+
+<input
+type="date"
+id="eventDate"
+required>
+
+</div>
+
+<!-- From Time -->
+
+<div class="inputBox">
+
+<label>From Time</label>
+
+<input
+type="time"
+id="fromTime"
+required>
+
+</div>
+
+<!-- To Time -->
+
+<div class="inputBox">
+
+<label>To Time</label>
+
+<input
+type="time"
+id="toTime"
+required>
+
+</div>
+                <!-- Faculty Coordinator -->
+
+                <div class="inputBox">
+
+                    <label>Faculty Coordinator</label>
+
+                    <input
+                        type="text"
+                        id="faculty"
+                        placeholder="Enter Faculty Coordinator Name"
+                        required>
+
+                </div>
+
+                <!-- Description -->
+
+                <div class="inputBox">
+
+                    <label>Event Description</label>
+
+                    <textarea
+                        id="description"
+                        rows="5"
+                        placeholder="Enter Event Description"
+                        required></textarea>
+
+                </div>
+
+                <!-- Check Availability -->
+
+                <button
+                    type="button"
+                    class="check-btn"
+                    onclick="checkAvailability()">
+
+                    <i class="fa-solid fa-calendar-check"></i>
+
+                    Check Hall Availability
+
+                </button>
+
+                <!-- Result -->
+
+                <div id="availabilityMessage" class="availability-box">
+
+                    Select date, hall and timings, then click
+                    <b>Check Hall Availability</b>.
+
+                </div>
+
+                <!-- Submit -->
+
+                <button
+                    type="submit"
+                    class="submit-btn">
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                    Submit Hall Booking Request
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <h3>EventSync</h3>
+
+        <p>
+
+            Shri Vishnu Engineering College for Women
+
+        </p>
+
+        <p>
+
+            Department of Computer Science and Engineering
+
+        </p>
+
+        <p>
+
+            © 2026 EventSync | Hall Booking Management System
+
+        </p>
+
+    </footer>
+
+    <script type="module" src="event.js"></script>
+
+</body>
+
+</html>

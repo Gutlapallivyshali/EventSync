@@ -1,0 +1,219 @@
+/* ================= RESET ================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+/* ================= BODY ================= */
+
+body{
+    background:#eef2f7;
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+
+    height:80px;
+
+    background:#162c4d;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 60px;
+
+}
+
+.logo{
+
+    color:#fff;
+
+    font-size:28px;
+
+    font-weight:bold;
+
+}
+
+nav ul{
+
+    display:flex;
+
+    list-style:none;
+
+}
+
+nav ul li{
+
+    margin-left:35px;
+
+}
+
+nav ul li a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:17px;
+
+}
+
+nav ul li a:hover{
+
+    color:#4ea3ff;
+
+}
+
+/* ================= MAIN ================= */
+
+.booking{
+
+    padding:50px;
+
+}
+
+.container{
+
+    width:950px;
+
+    margin:auto;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+}
+
+.container h1{
+
+    text-align:center;
+
+    color:#16345d;
+
+    margin-bottom:30px;
+
+}
+
+/* ================= DETAILS ================= */
+
+.details{
+
+    display:flex;
+
+    justify-content:space-around;
+
+    margin-bottom:30px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+}
+
+/* ================= TABLE ================= */
+
+.hall-table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+.hall-table th{
+
+    background:#16345d;
+
+    color:white;
+
+    padding:16px;
+
+    font-size:17px;
+
+}
+
+.hall-table td{
+
+    padding:16px;
+
+    text-align:center;
+
+    border:1px solid #ddd;
+
+}
+
+.hall-table tr:nth-child(even){
+
+    background:#f4f7fb;
+
+}
+
+.hall-table tr:hover{
+
+    background:#e7f1ff;
+
+}
+
+/* ================= BUTTON ================= */
+
+.btn-box{
+
+    text-align:center;
+
+    margin-top:35px;
+
+}
+
+.btn-box button{
+
+    width:180px;
+
+    height:48px;
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.btn-box button:hover{
+
+    background:#1d4ed8;
+
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+
+    margin-top:40px;
+
+    background:#162c4d;
+
+    color:white;
+
+    text-align:center;
+
+    padding:18px;
+}

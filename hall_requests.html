@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hall Booking Requests | EventSync</title>
+
+    <link rel="stylesheet" href="hall_requests.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+        <h2>EventSync</h2>
+
+        <ul>
+
+            <li>
+                <a href="admin_dashboard.html">
+                    <i class="fa-solid fa-house"></i>
+                    Dashboard
+                </a>
+            </li>
+
+            <li class="active">
+                <a href="hall_requests.html">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    Hall Requests
+                </a>
+            </li>
+
+            <li>
+                <a href="hall_management.html">
+                    <i class="fa-solid fa-building"></i>
+                    Hall Management
+                </a>
+            </li>
+
+            <li>
+                <a href="admin_login.html">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    Logout
+                </a>
+            </li>
+
+        </ul>
+
+    </div>
+
+    <!-- MAIN CONTENT -->
+
+    <div class="main-content">
+
+        <h1>Hall Booking Requests</h1>
+
+        <p>
+            Review and manage all hall booking requests submitted by club coordinators.
+        </p>
+        <!-- SUMMARY CARDS -->
+
+<div class="summary-cards">
+
+    <div class="card total">
+    <h3>Total Requests</h3>
+    <h2 id="totalCount">0</h2>
+</div>
+
+<div class="card pending-card">
+    <h3>Pending</h3>
+    <h2 id="pendingCount">0</h2>
+</div>
+
+<div class="card approved-card">
+    <h3>Approved</h3>
+    <h2 id="approvedCount">0</h2>
+</div>
+
+<div class="card rejected-card">
+    <h3>Rejected</h3>
+    <h2 id="rejectedCount">0</h2>
+</div>
+
+</div>
+
+        <div class="top-bar">
+
+            <input type="text"
+                id="searchInput"
+                placeholder="Search Coordinator, Club or Event">
+
+            <select id="statusFilter">
+
+                <option value="All">All Requests</option>
+                <option value="Pending">Pending</option>
+                <option value="Approved">Approved</option>
+                <option value="Rejected">Rejected</option>
+
+            </select>
+
+        </div>
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>ID</th>
+                    <th>Coordinator</th>
+                    <th>Club</th>
+                    <th>Event</th>
+                    <th>Hall</th>
+                    <th>Date</th>
+                    <th>Time</th>
+                    <th>Status</th>
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="requestTable">
+
+</tbody>
+        </table>
+
+    </div>
+
+    <script type="module" src="hall_requests.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EventSync Admin</title>
+
+<link rel="stylesheet" href="admin_login.css">
+
+</head>
+
+<body>
+
+<!-- Navigation -->
+
+<nav>
+
+<div class="logo">
+<h1>EventSync</h1>
+</div>
+
+<ul>
+
+<li><a href="home.html">Home</a></li>
+
+<li><a href="home.html#about">About</a></li>
+
+<li><a href="home.html#workflow">Workflow</a></li>
+
+<li><a href="home.html#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<!-- Main Container -->
+
+<div class="container">
+
+<!-- Left Image -->
+
+<div class="left">
+
+<img src="https://png.pngtree.com/png-clipart/20220616/original/pngtree-woman-sitting-in-front-of-laptop-online-business-png-image_8090128.png" alt="Banner">
+
+</div>
+
+<!-- Right Side -->
+
+<div class="right">
+
+<!-- Home -->
+
+<div id="home">
+
+<h1>Admin Portal</h1>
+
+<p>Select an option</p>
+
+<button onclick="showLogin()">Login</button>
+
+<button onclick="showRegister()">Registration</button>
+
+</div>
+
+<!-- Login Form -->
+
+<div id="loginBox" class="form">
+
+<h1>Admin Login</h1>
+
+<p>Login to continue managing events</p>
+
+<input
+type="email"
+id="loginEmail"
+placeholder="Enter Email">
+
+<small id="loginEmailError" class="error"></small>
+
+<input
+type="password"
+id="loginPassword"
+placeholder="Enter Password">
+
+<small id="loginPasswordError" class="error"></small>
+
+<button onclick="login()">Login</button>
+
+<button class="back" onclick="goHome()">Back</button>
+
+<p id="loginMsg"></p>
+
+</div>
+
+<!-- Registration Form -->
+
+<div id="registerBox" class="form">
+
+<h1>Admin Registration</h1>
+
+<p>Create Admin Account</p>
+
+<input
+type="email"
+id="regEmail"
+placeholder="Enter Email">
+
+<small id="regEmailError" class="error"></small>
+
+<input
+type="text"
+id="phone"
+placeholder="Enter Phone Number">
+
+<small id="phoneError" class="error"></small>
+
+<input
+type="password"
+id="regPassword"
+placeholder="Enter Password">
+
+<small id="regPasswordError" class="error"></small>
+
+<button onclick="register()">Register</button>
+
+<button class="back" onclick="goHome()">Back</button>
+
+<p id="registerMsg"></p>
+
+</div>
+
+</div>
+
+</div>
+
+<script type="module" src="admin_login.js"></script>
+
+</body>
+
+</html>

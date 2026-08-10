@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Request Details | EventSync</title>
+
+    <link rel="stylesheet" href="request_details.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Hall Booking Request Details</h1>
+
+    <div class="details-card">
+
+        <div class="row">
+            <label>Coordinator Name:</label>
+            <span id="coordinatorName">Ananya</span>
+        </div>
+
+        <div class="row">
+            <label>Club:</label>
+            <span id="club">Coding Club</span>
+        </div>
+
+        <div class="row">
+            <label>Event Name:</label>
+            <span id="eventName">AI Workshop</span>
+        </div>
+
+        <div class="row">
+            <label>Description:</label>
+            <span id="description">
+                Workshop on Artificial Intelligence.
+            </span>
+        </div>
+
+        <div class="row">
+            <label>Date:</label>
+            <span id="date">20 Aug 2026</span>
+        </div>
+
+       <div class="row">
+    <label>Time:</label>
+    <span id="time">09:00 AM - 11:00 AM</span>
+</div>
+
+        <div class="row">
+            <label>Venue:</label>
+            <span id="venue">A Block Seminar Hall</span>
+        </div>
+
+        <div class="row">
+            <label>Participants:</label>
+            <span id="participants">150</span>
+        </div>
+
+        <div class="row">
+            <label>Faculty Coordinator:</label>
+            <span id="faculty">Dr. Lakshmi</span>
+        </div>
+
+        <div class="row">
+            <label>Status:</label>
+
+            <span id="status" class="pending">
+                Pending
+            </span>
+
+        </div>
+
+        <div class="buttons">
+
+            <button class="approve" onclick="updateStatus('Approved')">
+                Approve
+            </button>
+
+            <button class="reject" onclick="updateStatus('Rejected')">
+                Reject
+            </button>
+
+            <button class="back" onclick="goBack()">
+                Back
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script type="module" src="request_details.js"></script>
+
+</body>
+
+</html>

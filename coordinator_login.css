@@ -1,0 +1,289 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f3f7fb;
+}
+
+/* ================= HEADER ================= */
+
+header{
+width:100%;
+height:80px;
+background:#0f2745;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:0 80px;
+}
+
+.logo{
+font-size:34px;
+font-weight:700;
+color:white;
+}
+
+nav a{
+text-decoration:none;
+margin-left:35px;
+color:white;
+font-size:17px;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#4ea5ff;
+}
+
+/* ================= LOGIN CONTAINER ================= */
+
+.login-container{
+display:flex;
+width:85%;
+margin:60px auto;
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 15px 35px rgba(0,0,0,.12);
+}
+
+/* ================= LEFT ================= */
+
+.left{
+width:50%;
+}
+
+.left img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+/* ================= RIGHT ================= */
+
+.right{
+width:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:50px;
+}
+
+.login-box{
+width:390px;
+}
+
+.login-box h2{
+font-size:36px;
+color:#0f2745;
+margin-bottom:10px;
+}
+
+.login-box p{
+color:#666;
+margin-bottom:25px;
+}
+
+/* ================= LABEL ================= */
+
+label{
+display:block;
+margin-top:18px;
+margin-bottom:8px;
+font-weight:600;
+color:#333;
+}
+
+/* ================= INPUT ================= */
+
+.input-box{
+position:relative;
+}
+
+.input-box input,
+.input-box select{
+
+width:100%;
+padding:15px 45px;
+border:1px solid #ccc;
+border-radius:8px;
+font-size:16px;
+outline:none;
+transition:.3s;
+background:white;
+
+}
+
+.input-box input:focus,
+.input-box select:focus{
+
+border-color:#0f2745;
+
+}
+
+.input-box i:first-child{
+
+position:absolute;
+left:15px;
+top:17px;
+color:#777;
+
+}
+
+.toggle{
+
+position:absolute;
+right:15px;
+top:17px;
+cursor:pointer;
+color:#666;
+
+}
+
+/* ================= BUTTON ================= */
+
+button{
+
+width:100%;
+padding:15px;
+border:none;
+background:#0f2745;
+color:white;
+font-size:18px;
+border-radius:8px;
+margin-top:25px;
+cursor:pointer;
+transition:.3s;
+
+}
+
+button:hover{
+
+background:#1b4b81;
+
+}
+
+/* ================= LINKS ================= */
+
+.forgot{
+
+display:block;
+margin-top:20px;
+text-align:center;
+text-decoration:none;
+font-weight:600;
+color:#0f2745;
+
+}
+
+.signup{
+
+text-align:center;
+margin-top:20px;
+
+}
+
+.signup a{
+
+text-decoration:none;
+font-weight:700;
+color:#0f2745;
+
+}
+
+.signup a:hover{
+
+text-decoration:underline;
+
+}
+
+/* ================= VALIDATION ================= */
+
+.error{
+
+display:block;
+font-size:13px;
+color:red;
+margin-top:5px;
+margin-left:5px;
+font-weight:500;
+
+}
+
+.input-error{
+
+border:2px solid red !important;
+
+}
+
+.input-success{
+
+border:2px solid #28a745 !important;
+
+}
+
+/* ================= SIGNUP ================= */
+
+#signupSection{
+
+margin-top:25px;
+
+}
+
+#signupSection h2{
+
+color:#0f2745;
+margin-bottom:20px;
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+header{
+
+padding:20px;
+flex-direction:column;
+height:auto;
+
+}
+
+nav{
+
+margin-top:15px;
+
+}
+
+.login-container{
+
+flex-direction:column;
+
+}
+
+.left{
+
+width:100%;
+height:320px;
+
+}
+
+.right{
+
+width:100%;
+padding:30px;
+
+}
+
+.login-box{
+
+width:100%;
+
+}
+
+}

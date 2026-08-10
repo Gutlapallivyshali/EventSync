@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coordinator Dashboard - EventSync</title>
+
+    <link rel="stylesheet" href="coordinator_dashboard.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <h2>EventSync</h2>
+
+        <ul>
+
+            <li class="active">🏠 Dashboard</li>
+
+            <li>
+                <button class="side-btn"
+                    onclick="location.href='event.html'">
+                    Create Event
+                </button>
+            </li>
+
+            <li>
+    <button class="side-btn"
+        onclick="location.href='history.html'">
+        📜 History
+    </button>
+</li>
+
+<button onclick="logout()">Logout</button>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="main">
+
+        <!-- Welcome -->
+
+        <div class="welcome">
+
+            <h1>Welcome, Coding Club Coordinator 👋</h1>
+
+            <p>Create and manage your club event requests.</p>
+
+        </div>
+
+
+        <!-- Cards -->
+
+        <section class="cards">
+
+            <div class="card">
+                <h3>📅 Total Events Created</h3>
+                <p id="totalEvents">0</p>
+            </div>
+
+            <div class="card">
+                <h3>⏳ Current Request</h3>
+                <p id="requestStatus">No Request</p>
+            </div>
+
+            <div class="card">
+                <h3>🏛 Requested hall
+                <p id="hallName">-</p>
+            </div>
+
+            <div class="card">
+                <h3>📆 Event Date</h3>
+                <p id="eventDate">-</p>
+            </div>
+
+        </section>
+
+
+
+        <!-- Current Event -->
+
+        <section class="event-box">
+
+            <h2>Current Event</h2>
+
+            <div id="noRequest">
+
+                <h3>No Active Event Request</h3>
+
+                <p>You haven't submitted any event request yet.</p>
+
+                <button onclick="location.href='event.html'">
+                    Create Event
+                </button>
+<button onclick="location.href='available_slots.html'">
+    View Available Slots
+</button>
+
+            </div>
+
+
+            <div id="eventDetails" class="hidden">
+
+                <p><b>Event Name :</b> <span id="eventName"></span></p>
+
+                <p><b>Club :</b> <span id="clubName"></span></p>
+
+                <p><b>Hall :</b> <span id="hall"></span></p>
+
+                <p><b>Date :</b> <span id="date"></span></p>
+
+                <p><b>Status :</b>
+                    <span class="pending">Pending</span>
+                </p>
+
+                <button onclick="location.href='available_slots.html'">
+    View Available Slots
+</button>
+            </div>
+
+
+            <div id="warning" class="hidden">
+
+                ⚠ You already have a pending request.
+                <br><br>
+
+                You can create another event only after approval or rejection.
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Available Slots -->
+
+        <section id="hallSection" class="event-box hidden">
+
+<h2>Available Halls</h2>
+
+<table class="slot-table">
+
+<tr>
+<th>Hall Name</th>
+<th>From</th>
+<th>To</th>
+<th>Capacity</th>
+</tr>
+
+<tr>
+<td>Seminar Hall A</td>
+<td id="hallFrom1"></td>
+<td id="hallTo1"></td>
+<td>150</td>
+</tr>
+
+<tr>
+<td>Seminar Hall B</td>
+<td id="hallFrom2"></td>
+<td id="hallTo2"></td>
+<td>120</td>
+</tr>
+
+<tr>
+<td>Conference Hall</td>
+<td id="hallFrom3"></td>
+<td id="hallTo3"></td>
+<td>100</td>
+</tr>
+
+<tr>
+<td>Auditorium</td>
+<td id="hallFrom4"></td>
+<td id="hallTo4"></td>
+<td>500</td>
+</tr>
+
+</table>
+
+<br>
+
+<button onclick="backToSlots()">
+Back
+</button>
+
+</section>
+        <!-- Available Halls -->
+
+        <section
+            id="hallSection"
+            class="event-box hidden">
+
+            <h2>Available Halls</h2>
+
+            <table class="slot-table">
+
+                <tr>
+
+                    <th>Hall</th>
+
+                    <th>Date</th>
+
+                    <th>From</th>
+
+                    <th>To</th>
+
+                    <th>Capacity</th>
+
+                </tr>
+
+                <tr>
+
+                    <td>Seminar Hall A</td>
+
+                    <td>25-07-2026</td>
+
+                    <td>09:00 AM</td>
+
+                    <td>11:00 AM</td>
+
+                    <td>150</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Seminar Hall B</td>
+
+                    <td>25-07-2026</td>
+
+                    <td>09:00 AM</td>
+
+                    <td>11:00 AM</td>
+
+                    <td>120</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Auditorium</td>
+
+                    <td>25-07-2026</td>
+
+                    <td>09:00 AM</td>
+
+                    <td>11:00 AM</td>
+
+                    <td>500</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Conference Hall</td>
+
+                    <td>25-07-2026</td>
+
+                    <td>09:00 AM</td>
+
+                    <td>11:00 AM</td>
+
+                    <td>100</td>
+
+                </tr>
+
+            </table>
+
+
+            <button onclick="backToSlots()">
+
+                Back
+
+            </button>
+
+        </section>
+
+
+
+        <!-- Bottom Back Button -->
+
+        <div class="bottom-back">
+    <button onclick="window.location.href='coordinator_login.html'">
+        Back
+    </button>
+</div>
+
+    </main>
+
+</div>
+
+<footer>
+
+© 2026 EventSync
+
+</footer>
+
+<script type="module" src="coordinator_dashboard.js"></script>
+<button onclick="window.location.href='available_slots.html'">
+    Back
+</button>
+
+</body>
+</html>

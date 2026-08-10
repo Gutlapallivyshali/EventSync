@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventSync | Hall Management</title>
+
+    <link rel="stylesheet" href="hall_management.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<!--================ NAVBAR ================-->
+
+<nav>
+
+    <div class="logo">
+        EventSync
+    </div>
+
+    <ul>
+
+        <li><a href="home.html">Home</a></li>
+
+<li><a href="home.html#about">About</a></li>
+
+<li><a href="home.html#workflow">Workflow</a></li>
+
+<li><a href="home.html#contact">Contact</a></li>
+
+    </ul>
+
+</nav>
+
+<!--================ PAGE TITLE ================-->
+
+<section class="title">
+
+<h1>Manage Event</h1>
+
+<p>Fill in the details below to create your event and submit a hall booking request.</p>
+
+</section>
+
+<!--================ SEARCH ================-->
+
+<div class="search-area">
+
+<input
+type="text"
+id="searchHall"
+placeholder="Search Hall">
+
+<select id="filterStatus">
+
+<option value="all">All Halls</option>
+
+<option value="available">Available</option>
+
+<option value="booked">Booked</option>
+
+</select>
+<button id="addHallBtn">
+    <i class="fa-solid fa-plus"></i>
+    Add Hall
+</button>
+
+</div>
+
+<!--================ MAIN CONTAINER ================-->
+
+<div class="container">
+
+<!--================ LEFT SIDE ================-->
+
+<div class="left">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Hall Name</th>
+
+<th>Capacity</th>
+
+<th>Status</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="hallTable">
+
+<!-- JS will load data -->
+
+</tbody>
+
+</table>
+
+
+
+</div>
+
+<!--================ RIGHT SIDE ================-->
+
+<div class="right">
+
+<div class="calendarCard">
+
+<h2>
+
+<i class="fa-solid fa-calendar-days"></i>
+
+<span id="monthTitle">
+July 2026
+</span>
+
+</h2>
+
+<div id="calendar"></div>
+
+<div class="legend">
+
+<h3>Legend</h3>
+
+<p>🟢 Green : All halls are available</p>
+
+<p>🟡 Yellow : Some halls are booked</p>
+
+<p>🔴 Red : All halls are fully booked (9 AM - 10 PM)</p>
+
+</div>
+
+</div>
+
+<!--================ VIEW MODAL ================-->
+
+<div class="modal" id="viewModal">
+
+<div class="modalContent">
+
+<span class="close">&times;</span>
+
+<h2>Hall Details</h2>
+
+<hr>
+
+<p><b>Hall Name :</b> <span id="hallName"></span></p>
+
+<p><b>Status :</b> <span id="hallStatus"></span></p>
+
+<p><b>Booked By :</b> <span id="bookedBy"></span></p>
+
+<p><b>Club Name :</b> <span id="clubName"></span></p>
+
+<p><b>Event Name :</b> <span id="eventName"></span></p>
+
+<p><b>Capacity :</b> <span id="hallCapacity"></span></p>
+
+<p><b>Date :</b> <span id="hallDate"></span></p>
+
+<p><b>Time :</b> <span id="hallTime"></span></p>
+
+<button id="closeModal">
+
+Close
+
+</button>
+
+</div>
+
+</div>
+
+<!--================ HISTORY MODAL ================-->
+
+<div class="modal" id="historyModal">
+
+<div class="historyContent">
+
+<span id="closeHistory" class="historyClose">&times;</span>
+
+<h2>Hall Booking History</h2>
+
+<hr>
+
+<div id="historyData">
+
+<!-- JS -->
+
+</div>
+
+</div>
+
+</div>
+
+<!--================ EDIT MODAL ================-->
+
+
+
+
+<!--================ EDIT MODAL ================-->
+
+<div class="modal" id="editModal">
+
+<div class="editContent">
+
+
+<span id="closeEdit" class="editClose">
+&times;
+</span>
+
+
+<h2>Edit Hall</h2>
+
+<hr>
+
+
+<input
+type="text"
+id="editHallName"
+placeholder="Hall Name">
+
+
+<input
+type="number"
+id="editCapacity"
+placeholder="Capacity">
+
+
+
+<select id="editStatus">
+
+<option value="available">
+Available
+</option>
+
+
+<option value="booked">
+Booked
+</option>
+
+</select>
+
+
+
+<div class="buttons">
+
+
+<button id="saveEdit">
+
+Save
+
+</button>
+
+
+
+<button id="deleteHall">
+
+Delete
+
+</button>
+
+
+
+<button id="cancelHall">
+
+Cancel
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+<!--================ AVAILABLE HALLS MODAL ================-->
+
+<div class="modal" id="availabilityModal">
+
+<div class="modalContent">
+
+<span id="availabilityClose" class="close">&times;</span>
+
+<h2>Available Halls</h2>
+
+<hr>
+
+<div id="availabilityData">
+
+</div>
+
+</div>
+
+</div>
+<!--================ CALENDAR DETAILS MODAL ================-->
+
+<div class="modal" id="calendarModal">
+
+
+<div class="modalContent">
+
+
+<span id="closeCalendar" class="close">
+&times;
+</span>
+
+
+<h2 id="calendarTitle">
+
+</h2>
+
+
+<hr>
+
+
+<div id="calendarContent">
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+<div class="bottomBack">
+
+<button class="backBtn"
+
+onclick="location.href='admin_dashboard.html'">
+
+<i class="fa-solid fa-arrow-left"></i>
+
+Back to Admin Dashboard
+
+</button>
+
+</div>
+<!--================ ADD HALL MODAL ================-->
+
+<div class="modal" id="addHallModal">
+
+    <div class="editContent">
+
+        <span id="closeAddHall" class="editClose">&times;</span>
+
+        <h2>Add New Hall</h2>
+
+        <hr>
+
+        <input
+            type="text"
+            id="newHallName"
+            placeholder="Hall Name">
+
+        <input
+            type="number"
+            id="newCapacity"
+            placeholder="Capacity">
+
+        <div class="buttons">
+
+            <button id="saveHall">
+                Add Hall
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+<!--================ FOOTER ================-->
+
+
+<script type="module" src="hall_management.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Request History | EventSync</title>
+
+<link rel="stylesheet" href="history.css">
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">EventSync</div>
+
+<ul>
+
+<li><a href="coordinator_dashboard.html">Dashboard</a></li>
+
+<li><a href="event.html">Create Event</a></li>
+
+<li><a href="history.html">History</a></li>
+
+</ul>
+
+</nav>
+
+<div class="container">
+
+<h1>My Event Requests</h1>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Event</th>
+<th>Hall</th>
+<th>Date</th>
+<th>Time</th>
+<th>Status</th>
+
+</tr>
+
+</thead>
+
+<tbody id="historyBody">
+
+</tbody>
+
+</table>
+
+<br>
+
+<button onclick="window.location.href='coordinator_dashboard.html'">
+
+Back
+
+</button>
+
+</div>
+
+<script type="module" src="history.js"></script>
+
+</body>
+</html>

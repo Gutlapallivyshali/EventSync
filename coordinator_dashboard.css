@@ -1,0 +1,374 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins", Arial, sans-serif;
+}
+
+
+body{
+    background:#f1f5f9;
+    color:#1e293b;
+}
+
+
+/* Main Layout */
+
+.dashboard{
+    display:flex;
+    min-height:100vh;
+}
+
+
+/* Sidebar */
+
+.sidebar{
+    width:260px;
+    background:#0f172a;
+    color:white;
+    padding:30px 20px;
+    position:fixed;
+    height:100vh;
+}
+
+
+.sidebar h2{
+    text-align:center;
+    font-size:28px;
+    margin-bottom:40px;
+    letter-spacing:1px;
+}
+
+
+.sidebar ul{
+    list-style:none;
+}
+
+
+.sidebar li{
+    padding:15px 20px;
+    margin-bottom:15px;
+    border-radius:10px;
+    font-size:17px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+
+.sidebar li:hover,
+.sidebar .active{
+    background:#2563eb;
+}
+
+
+/* Main Content */
+
+.main{
+    margin-left:260px;
+    width:calc(100% - 260px);
+    padding:35px;
+}
+
+
+/* Welcome Banner */
+
+.welcome{
+    background:white;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    margin-bottom:30px;
+}
+
+
+.welcome h1{
+    font-size:30px;
+    color:#0f172a;
+    margin-bottom:10px;
+}
+
+
+.welcome p{
+    color:#64748b;
+    font-size:16px;
+}
+
+
+
+/* Cards Section */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+
+.card h3{
+    font-size:16px;
+    color:#64748b;
+    margin-bottom:15px;
+}
+
+
+.card p{
+    font-size:24px;
+    font-weight:600;
+    color:#2563eb;
+}
+
+
+
+/* Current Event Box */
+
+.event-box{
+
+    margin-top:35px;
+    background:white;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+
+}
+
+
+.event-box h2{
+
+    font-size:25px;
+    margin-bottom:25px;
+    color:#0f172a;
+
+}
+
+
+.event-box p{
+
+    font-size:16px;
+    margin:15px 0;
+    color:#475569;
+
+}
+
+
+.event-box b{
+
+    color:#1e293b;
+
+}
+
+
+/* Status */
+
+.pending{
+
+    color:#f59e0b;
+    font-weight:bold;
+
+}
+
+
+
+/* Warning */
+
+#warning{
+
+    margin-top:25px;
+    padding:15px 20px;
+    background:#fff7ed;
+    border-left:5px solid #f97316;
+    color:#c2410c;
+    border-radius:10px;
+    line-height:1.6;
+
+}
+
+
+
+/* Buttons */
+
+button{
+
+    margin-top:25px;
+    padding:12px 30px;
+    border:none;
+    border-radius:10px;
+    background:#2563eb;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+
+}
+
+
+button:hover{
+
+    background:#1d4ed8;
+
+}
+
+
+button:disabled{
+
+    background:#94a3b8;
+    cursor:not-allowed;
+
+}
+
+
+
+/* No Request */
+
+.hidden{
+
+    display:none;
+
+}
+
+
+
+/* Footer */
+
+footer{
+
+    margin-left:260px;
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+
+
+/* Responsive */
+
+@media(max-width:1100px){
+
+    .cards{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+
+
+@media(max-width:700px){
+
+    .dashboard{
+        display:block;
+    }
+
+
+    .sidebar{
+
+        position:relative;
+        width:100%;
+        height:auto;
+
+    }
+
+
+    .main{
+
+        margin-left:0;
+        width:100%;
+        padding:20px;
+
+    }
+
+
+    footer{
+
+        margin-left:0;
+
+    }
+
+
+    .cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+.slot-table{
+
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+
+}
+
+.slot-table th{
+
+    background:#2563eb;
+    color:white;
+    padding:15px;
+
+}
+
+.slot-table td{
+
+    padding:15px;
+    border:1px solid #ddd;
+    text-align:center;
+
+}
+
+.slot-table tr:nth-child(even){
+
+    background:#f8fafc;
+
+}
+
+.slot-table tr:hover{
+
+    background:#eff6ff;
+
+}
+
+.back-page{
+
+    margin-top:30px;
+    text-align:center;
+
+}
+
+.back-page button{
+
+    padding:12px 40px;
+
+}
+input[type="date"],
+input[type="time"]{
+
+width:100%;
+
+padding:12px;
+
+margin-top:8px;
+
+margin-bottom:20px;
+
+border:1px solid #ccc;
+
+border-radius:8px;
+
+font-size:16px;
+
+}
